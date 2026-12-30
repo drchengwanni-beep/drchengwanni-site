@@ -584,7 +584,26 @@ html:lang(zh) .ghead h2{white-space:nowrap}
   #about .pillar .pmore{display:inline-block;font-size:14.5px;color:var(--accent);font-weight:600}
 }
 </style>
-<style>@font-face{font-family:"Iansui TC Display";src:url(fonts/iansui-tc-display.woff2?v=86d73cf2) format("woff2");font-display:swap}:root{--display:"Iansui TC Display","Kaiti TC","DFKai-SB",serif !important}</style></head>
+<style>@font-face{font-family:"Iansui TC Display";src:url(fonts/iansui-tc-display.woff2?v=4ec14c59) format("woff2");font-display:swap}:root{--display:"Iansui TC Display","Kaiti TC","DFKai-SB",serif !important}</style><style id="glance2css">
+#glance .ghls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
+@media(min-width:761px){#glance .ghls{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#glance .ghl{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:inherit}
+#glance .ghlc{display:block;aspect-ratio:1/1;border-radius:6px;overflow:hidden;background:var(--surface);margin-bottom:6px}
+#glance .ghlc img{width:100%;height:100%;object-fit:cover;display:block}
+#glance .ghl b{font-weight:600;line-height:1.4}
+#glance .ghl small{font-size:.82em;color:var(--muted);line-height:1.45}
+#glance .ghl:hover b{color:var(--accent)}
+#glance .gtl{list-style:none;margin:0;padding:0}
+#glance .gtl li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+#glance .gtl li:last-child{border-bottom:1px solid var(--line)}
+#glance .gtl time{font-family:var(--latin);color:var(--accent);font-size:.95em;padding-top:1px}
+#glance .gtl b{display:block;font-weight:500;line-height:1.55;text-wrap:pretty}
+#glance .gtl small{display:block;font-size:.84em;color:var(--muted);margin-top:2px}
+#gback{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:60;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:11px 20px;font:inherit;font-size:15px;box-shadow:0 4px 14px rgba(0,0,0,.18);transition:opacity .2s,transform .2s;cursor:pointer}
+#gback.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+@media (prefers-reduced-motion:reduce){#gback{transition:none}}
+</style>
+</head>
 <body>
 <div class="wrap">
   <nav aria-label="主導航">
@@ -634,18 +653,23 @@ html:lang(zh) .ghead h2{white-space:nowrap}
 
     <div class="ghead"><h2>著作</h2><span>Books and writing</span></div>
     <div class="gtable">
+      <div class="grow2"><div class="grh"><h3>最新亮點</h3><p>近期出版與即將出版</p></div><div class="grb"><div class="ghls"><a class="ghl" href="#book-metoo"><span class="ghlc"><img src="img/iwantgo-cover.jpg" alt="" loading="lazy"></span><b>《我也要去！》</b><small>2026.12 聖誕繪本新書</small></a><a class="ghl" href="#book-fengyou"><span class="ghlc"><img src="img/fengyou-cover.jpg" alt="" loading="lazy"></span><b>《風油阿伯》</b><small>2026 新小瓜繪本</small></a><a class="ghl" href="#book-huiya"><span class="ghlc"><img src="img/huiya-cover.jpg" alt="" loading="lazy"></span><b>《繪芽集》</b><small>2026.09 教具比賽專書</small></a><a class="ghl" href="#book-zhiqu"><span class="ghlc"><img src="img/zhiqu-cover.jpg" alt="" loading="lazy"></span><b>《智趣錄》</b><small>2027 即將出版</small></a></div></div></div>
       <div class="grow2"><div class="grh"><h3>繪本</h3><p>聖誕老人系列、新小瓜、5E 系列</p></div><div class="grb"><span class="gdots" data-groups="santa,xiaogua,5e" data-pick="metoo,pipi,chimney,fengyou,hidelove,phone,haze,picnic,mosquito,hug,stone"></span><a class="glink" href="#shelf-picture">看全部繪本</a></div></div>
-      <div class="grow2"><div class="grh"><h3>教學專書</h3><p>節慶教學、教具比賽與課程專書</p></div><div class="grb"><span class="gdots" data-groups="teaching"></span><a class="glink" href="#shelf-teaching">看全部教學專書</a></div></div>
-      <div class="grow2"><div class="grh"><h3>大學教材</h3><p>新躍社科大學 BECCE 課程教材（鄭博士督導與審改）</p></div><div class="grb"><span class="gdots" data-groups="textbook"></span><a class="glink" href="#shelf-textbook">看全部大學教材</a></div></div>
+      <div class="grow2"><div class="grh"><h3>專業書籍</h3><p>節慶教學、教具比賽、幼教現場與課程專書</p></div><div class="grb"><span class="gdots" data-groups="teaching,soon" data-max="5"></span><a class="glink" href="#shelf-teaching">看全部專業書籍</a></div></div>
       <div class="grow2"><div class="grh"><h3>期刊論文與專文</h3><p>研究論文、期刊文章與專欄</p></div><div class="grb"><ul class="glist"><li>〈閱讀生態系：新加坡學前華語文教室的概念架構〉</li><li>〈繪本里的道具學：宮西達也的超神奇〉</li><li>Reimagining Santa Claus in a Tropical Asian City: Cultural Codes of Childhood in Singapore Picture Books</li></ul><a class="glink" href="#papers">看全部期刊論文</a></div></div>
     </div>
 
-    <div class="ghead"><h2>媒體、演講與故事說演</h2><span>Media, talks and storytelling</span></div>
-    <div class="gtable">
-      <div class="grow2"><div class="grh"><h3>媒體報道</h3><p>電視、電臺與報章</p></div><div class="grb"><ul class="glist"><li>8 頻道《獅城有約》</li><li>958 城市頻道</li><li>《聯合早報》</li><li>8視界</li></ul><a class="glink" href="#press-list">看全部報道</a></div></div>
-      <div class="grow2"><div class="grh"><h3>研討會與演講</h3><p>國際學術會議與主題演講</p></div><div class="grb"><ul class="glist"><li>俄羅斯南方聯邦大學國際學術會議</li><li>蘇州大學新幼教國際學術會議</li><li>亞洲兒童讀物節（AFCC）</li><li>華文作為第二語言之教與學國際研討會</li><li>新加坡學前教育論壇（SUSS）</li></ul><a class="glink" href="#keynotes">看全部演講</a></div></div>
-      <div class="grow2"><div class="grh"><h3>沉浸式遊戲親子故事說演</h3><p>與家長、孩子一起聽、說、讀、玩</p></div><div class="grb"><ul class="glist"><li>新加坡在地聖誕繪本新書系列說演</li><li>小學與社區親子閱讀嘉年華</li><li>節慶親子工作坊</li></ul><a class="glink" href="#story-list">看全部故事說演</a></div></div>
-    </div>
+    <div class="ghead"><h2>研討會與演講</h2><span>Conferences and talks</span></div>
+    <ul class="gtl"><li><time>2026.02</time><span><b>Reimagining Santa Claus in a Tropical Asian City</b><small>俄羅斯南方聯邦大學國際學術會議</small></span></li><li><time>2025.11</time><span><b>〈兒童文化設計 × 5E 框架：打造支撐兒童能動性的閱讀宇宙〉</b><small>蘇州大學新幼教國際學術會議專題演講</small></span></li><li><time>2025.09</time><span><b>〈凝觀故事的根，行走文化的路：從本地繪本看新加坡學前華文教育的想象與實踐〉</b><small>新加坡學前教育論壇（SUSS）</small></span></li><li><time>2024.05</time><span><b>〈從煙囪說起：新加坡繪本創作中的文本在地化歷程〉</b><small>亞洲兒童讀物節（AFCC）</small></span></li><li><time>2020.09</time><span><b>〈後疫情時代的幼兒園教室〉</b><small>華文作為第二語言之教與學國際研討會</small></span></li><li><time>2018.09</time><span><b>〈新加坡學前華文教師跨文化適應之探討〉</b><small>華文作為第二語言之教與學國際研討會</small></span></li></ul>
+    <p class="gmore"><a class="glink" href="#keynotes">看全部演講</a></p>
+
+    <div class="ghead"><h2>沉浸式遊戲親子故事說演</h2><span>Storytelling and play for families</span></div>
+    <ul class="gtl"><li><time>2026.12</time><span><b>《我也要去！》新書發佈會暨沉浸式遊戲親子故事說演</b><small>中央公共圖書館</small></span></li><li><time>2026.12</time><span><b>《我要我的屁屁馴鹿！》聖誕快閃親子故事說演</b><small>友誼書齋</small></span></li><li><time>2026.11</time><span><b>南洋小學閱讀嘉年華“童話之夜——聖誕歷險”</b><small>特別嘉賓</small></span></li><li><time>2025.11</time><span><b>華助會（CDAC）親子閱讀嘉年華雙語故事說演</b><small>約 200 個家庭參與</small></span></li><li><time>2024.09</time><span><b>《小小拇指》中秋親子工作坊：“長鵝”與“嫦娥”故事說演</b><small>《聯合早報》報道</small></span></li></ul>
+    <p class="gmore"><a class="glink" href="#story-list">看全部故事說演</a></p>
+
+    <div class="ghead"><h2>媒體報道</h2><span>In the media</span></div>
+    <ul class="gtl"><li><time>2026.12</time><span><b>958《育兒ING》：熨斗父母，在關愛與放手之間</b><small>958 城市頻道</small></span></li><li><time>2026</time><span><b>假期留白也是學習，補習應對準孩子的困難，而非家長的焦慮</b><small>8 頻道《獅城有約》</small></span></li><li><time>2026.12</time><span><b>從繪本到課本，陪孩子跨越閱讀的第一道門檻</b><small>958《新聞開麥啦》</small></span></li><li><time>2024.12</time><span><b>〈加入戲劇性“音效”　讓親子閱讀更有趣〉</b><small>《聯合早報》專訪</small></span></li></ul>
+    <p class="gmore"><a class="glink" href="#press-list">看全部報道</a></p>
 
     <nav class="gnext" aria-label="繼續閱讀">
       <a href="#services"><b>邀請合作</b><span>園所培訓、演講講座、親子故事說演、繪本出版</span></a>
@@ -3036,7 +3060,7 @@ renderShelves(); route(); window.addEventListener('hashchange', route);
 })();
 </script>
 <script>
-(function(){function fill(){if(typeof BOOKS==='undefined')return;document.querySelectorAll('.gdots[data-groups]').forEach(function(box){var g=box.dataset.groups.split(',');var list=BOOKS.filter(function(b){return g.indexOf(b.group)>-1&&(b.thumb||b.cover)});if(box.dataset.pick){var pk=box.dataset.pick.split(',');list.sort(function(x,y){var a=pk.indexOf(x.id),b=pk.indexOf(y.id);return (a<0?99:a)-(b<0?99:b);});}var max=g.length>1?11:5;box.innerHTML='';list.slice(0,max).forEach(function(b){var im=document.createElement('img');im.src=b.thumb||b.cover;im.alt='';im.loading='lazy';box.appendChild(im);});if(list.length>max){var i=document.createElement('i');i.textContent='+'+(list.length-max);box.appendChild(i);}});}
+(function(){function fill(){if(typeof BOOKS==='undefined')return;document.querySelectorAll('.gdots[data-groups]').forEach(function(box){var g=box.dataset.groups.split(',');var list=BOOKS.filter(function(b){return g.indexOf(b.group)>-1&&(b.thumb||b.cover)});if(box.dataset.pick){var pk=box.dataset.pick.split(',');list.sort(function(x,y){var a=pk.indexOf(x.id),b=pk.indexOf(y.id);return (a<0?99:a)-(b<0?99:b);});}var max=box.dataset.max?+box.dataset.max:(g.length>1?11:5);box.innerHTML='';list.slice(0,max).forEach(function(b){var im=document.createElement('img');im.src=b.thumb||b.cover;im.alt='';im.loading='lazy';box.appendChild(im);});if(list.length>max){var i=document.createElement('i');i.textContent='+'+(list.length-max);box.appendChild(i);}});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fill);else fill();})();
 </script>
 <script>
@@ -3044,6 +3068,11 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 var sel='#glance .gpt>span,#glance .gnext a>span,#glance .grh p,#glance .gecot>span';
 document.querySelectorAll(sel).forEach(function(el){if(el.children.length)return;var t=el.textContent;var parts=t.replace('圍繞孩子展開','圍繞孩子展開\u0001').replace('圍繞孩子展開','圍繞孩子展開\u0001').match(/[^、，（\u0001]+[、，\u0001]?|（[^）]*）/g);if(parts)parts=parts.map(function(p){return p.replace('\u0001','')});if(!parts||parts.length<2)return;el.textContent='';parts.forEach(function(p){var sp=document.createElement('span');sp.className='nb';sp.textContent=p;el.appendChild(sp);});});})();
 </script>
+<button type="button" id="gback" aria-label="回到 30 秒導覽">↑ 回到 30 秒導覽</button>
+<script>(function(){var g=document.getElementById('glance'),b=document.getElementById('gback');if(!g||!b)return;var y=null;
+g.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;y=window.scrollY;setTimeout(function(){b.classList.add('on')},350);});
+b.addEventListener('click',function(){if(y!==null)window.scrollTo({top:y,behavior:'smooth'});b.classList.remove('on');y=null;});
+window.addEventListener('scroll',function(){if(y===null)return;var r=g.getBoundingClientRect();if(r.bottom>innerHeight*.5&&r.top<innerHeight*.5){b.classList.remove('on');y=null;}},{passive:true});})();</script>
 </body>
 </html>
 

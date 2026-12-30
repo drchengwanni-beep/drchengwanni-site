@@ -585,6 +585,25 @@ html:lang(zh) .ghead h2{white-space:nowrap}
 }
 </style>
 <style>:root{--display:"Newsreader",Georgia,serif}.hero .en,.sechead span,.pillar h3 small{display:none}.dgrid .en{font-family:var(--body);font-style:normal}</style>
+<style id="glance2css">
+#glance .ghls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
+@media(min-width:761px){#glance .ghls{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#glance .ghl{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:inherit}
+#glance .ghlc{display:block;aspect-ratio:1/1;border-radius:6px;overflow:hidden;background:var(--surface);margin-bottom:6px}
+#glance .ghlc img{width:100%;height:100%;object-fit:cover;display:block}
+#glance .ghl b{font-weight:600;line-height:1.4}
+#glance .ghl small{font-size:.82em;color:var(--muted);line-height:1.45}
+#glance .ghl:hover b{color:var(--accent)}
+#glance .gtl{list-style:none;margin:0;padding:0}
+#glance .gtl li{display:grid;grid-template-columns:5.2em 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+#glance .gtl li:last-child{border-bottom:1px solid var(--line)}
+#glance .gtl time{font-family:var(--latin);color:var(--accent);font-size:.95em;padding-top:1px}
+#glance .gtl b{display:block;font-weight:500;line-height:1.55;text-wrap:pretty}
+#glance .gtl small{display:block;font-size:.84em;color:var(--muted);margin-top:2px}
+#gback{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:60;background:var(--accent);color:#fff;border:0;border-radius:999px;padding:11px 20px;font:inherit;font-size:15px;box-shadow:0 4px 14px rgba(0,0,0,.18);transition:opacity .2s,transform .2s;cursor:pointer}
+#gback.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+@media (prefers-reduced-motion:reduce){#gback{transition:none}}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -633,20 +652,25 @@ html:lang(zh) .ghead h2{white-space:nowrap}
       <span class="gecot"><small>A framework proposed by Dr Cheng</small><b>Reading ecosystem</b><span>Language materials are the sunlight, preparation the soil, interactive reading the water and extension activities the air: a whole reading experience built around the child.</span><em class="glink">About the reading ecosystem</em></span>
     </a>
 
-    <div class="ghead"><h2>Books</h2><span>Books and writing</span></div>
+    <div class="ghead"><h2>Books and writing</h2></div>
     <div class="gtable">
+      <div class="grow2"><div class="grh"><h3>Latest highlights</h3><p>Recent and forthcoming</p></div><div class="grb"><div class="ghls"><a class="ghl" href="#book-metoo"><span class="ghlc"><img src="img/iwantgo-cover.jpg" alt="" loading="lazy"></span><b>I Want to Go Too!</b><small>2026.12 · new Christmas picture book</small></a><a class="ghl" href="#book-fengyou"><span class="ghlc"><img src="img/fengyou-cover.jpg" alt="" loading="lazy"></span><b>Uncle Feng You</b><small>2026 · Xin Xiao Gua picture book</small></a><a class="ghl" href="#book-huiya"><span class="ghlc"><img src="img/huiya-cover.jpg" alt="" loading="lazy"></span><b>《绘芽集》</b><small>2026.09 · teaching-aids competition book</small></a><a class="ghl" href="#book-zhiqu"><span class="ghlc"><img src="img/zhiqu-cover.jpg" alt="" loading="lazy"></span><b>《智趣录》</b><small>Forthcoming 2027</small></a></div></div></div>
       <div class="grow2"><div class="grh"><h3>Picture books</h3><p>Santa series, Xin Xiao Gua and 5E series</p></div><div class="grb"><span class="gdots" data-groups="santa,xiaogua,5e" data-pick="metoo,pipi,chimney,fengyou,hidelove,phone,haze,picnic,mosquito,hug,stone"></span><a class="glink" href="#shelf-picture">All picture books</a></div></div>
-      <div class="grow2"><div class="grh"><h3>Teaching books</h3><p>Festival teaching, teaching-aids competition and curriculum books</p></div><div class="grb"><span class="gdots" data-groups="teaching"></span><a class="glink" href="#shelf-teaching">All teaching books</a></div></div>
-      <div class="grow2"><div class="grh"><h3>University course materials</h3><p>SUSS BECCE course materials (supervised and revised by Dr Cheng)</p></div><div class="grb"><span class="gdots" data-groups="textbook"></span><a class="glink" href="#shelf-textbook">All course materials</a></div></div>
+      <div class="grow2"><div class="grh"><h3>Professional books</h3><p>Festival teaching, teaching-aids competitions, classroom practice and curriculum</p></div><div class="grb"><span class="gdots" data-groups="teaching,soon" data-max="5"></span><a class="glink" href="#shelf-teaching">All professional books</a></div></div>
       <div class="grow2"><div class="grh"><h3>Papers and articles</h3><p>Research papers, journal articles and columns</p></div><div class="grb"><ul class="glist"><li>“Reading ecosystem: A conceptual framework for Singapore preschool Chinese-language classrooms”</li><li>Props in Picture Books: The Super-Magical World of Tatsuya Miyanishi</li><li>Reimagining Santa Claus in a Tropical Asian City: Cultural Codes of Childhood in Singapore Picture Books</li></ul><a class="glink" href="#papers">All papers and articles</a></div></div>
     </div>
 
-    <div class="ghead"><h2>Media, talks and storytelling</h2><span>Media, talks and storytelling</span></div>
-    <div class="gtable">
-      <div class="grow2"><div class="grh"><h3>In the media</h3><p>TV, radio and newspapers</p></div><div class="grb"><ul class="glist"><li>Channel 8, Hello Singapore</li><li>CAPITAL 958</li><li>《联合早报》</li><li>8world</li></ul><a class="glink" href="#press-list">All media coverage</a></div></div>
-      <div class="grow2"><div class="grh"><h3>Conferences and talks</h3><p>International conferences and keynotes</p></div><div class="grb"><ul class="glist"><li>Southern Federal University conference (Russia)</li><li>Soochow University ECE conference</li><li>Asian Festival of Children’s Content (AFCC)</li><li>Intl. Conference on Teaching Chinese as a Second Language</li><li>Singapore ECE Forum (SUSS)</li></ul><a class="glink" href="#keynotes">All talks</a></div></div>
-      <div class="grow2"><div class="grh"><h3>Dr Cheng’s Storytelling and Play for Families</h3><p>Listening, telling, reading and playing with families</p></div><div class="grb"><ul class="glist"><li>Singapore-set Christmas picture-book series: launch storytelling</li><li>School and community family reading carnivals</li><li>Festival family workshops</li></ul><a class="glink" href="#story-list">All storytelling sessions</a></div></div>
-    </div>
+    <div class="ghead"><h2>Conferences and talks</h2></div>
+    <ul class="gtl"><li><time>2026.02</time><span><b>Reimagining Santa Claus in a Tropical Asian City</b><small>Southern Federal University international conference, Russia</small></span></li><li><time>2025.11</time><span><b>Children’s cultural design × the 5E framework: building a reading universe that supports children’s agency</b><small>Soochow University ECE international conference, invited talk</small></span></li><li><time>2025.09</time><span><b>Roots of stories, paths of culture: local picture books and Singapore preschool Chinese education</b><small>Singapore ECE Forum (SUSS)</small></span></li><li><time>2024.05</time><span><b>Starting from the chimney: localising text in Singapore picture-book creation</b><small>Asian Festival of Children’s Content (AFCC)</small></span></li><li><time>2020.09</time><span><b>The kindergarten classroom after the pandemic</b><small>International Conference on Teaching Chinese as a Second Language</small></span></li><li><time>2018.09</time><span><b>Cross-cultural adaptation of preschool Chinese teachers in Singapore</b><small>International Conference on Teaching Chinese as a Second Language</small></span></li></ul>
+    <p class="gmore"><a class="glink" href="#keynotes">All talks</a></p>
+
+    <div class="ghead"><h2>Storytelling and play for families</h2></div>
+    <ul class="gtl"><li><time>2026.12</time><span><b>I Want to Go Too! book launch with immersive storytelling and play</b><small>Central Public Library</small></span></li><li><time>2026.12</time><span><b>Christmas pop-up storytelling: I Want My Reindeer!</b><small>Maha Yu Yi bookshop</small></span></li><li><time>2026.11</time><span><b>Nanyang Primary School reading carnival, “A Fairy-tale Night: Christmas Adventure”</b><small>Special guest</small></span></li><li><time>2025.11</time><span><b>CDAC family reading carnival: bilingual storytelling</b><small>About 200 families</small></span></li><li><time>2024.09</time><span><b>Little Thumb mid-autumn family workshop storytelling</b><small>Reported by Lianhe Zaobao</small></span></li></ul>
+    <p class="gmore"><a class="glink" href="#story-list">All storytelling events</a></p>
+
+    <div class="ghead"><h2>In the media</h2></div>
+    <ul class="gtl"><li><time>2026.12</time><span><b>Parenting ING: lawnmower parents, between love and letting go</b><small>Capital 958</small></span></li><li><time>2026</time><span><b>Holiday downtime is learning too: tuition should meet the child’s difficulty, not the parent’s anxiety</b><small>Channel 8, Hello Singapore</small></span></li><li><time>2026.12</time><span><b>From picture books to textbooks: helping children over the first reading threshold</b><small>Capital 958</small></span></li><li><time>2024.12</time><span><b>Adding dramatic “sound effects” to make family reading more fun</b><small>Lianhe Zaobao interview</small></span></li></ul>
+    <p class="gmore"><a class="glink" href="#press-list">All media coverage</a></p>
 
     <nav class="gnext" aria-label="Read on">
       <a href="#services"><b>Work with Dr Cheng</b><span>Centre training, talks, family storytelling, picture-book publishing</span></a>
@@ -3368,7 +3392,7 @@ renderShelves(); route(); window.addEventListener('hashchange', route);
 })();
 </script>
 <script>
-(function(){function fill(){if(typeof BOOKS==='undefined')return;document.querySelectorAll('.gdots[data-groups]').forEach(function(box){var g=box.dataset.groups.split(',');var list=BOOKS.filter(function(b){return g.indexOf(b.group)>-1&&(b.thumb||b.cover)});if(box.dataset.pick){var pk=box.dataset.pick.split(',');list.sort(function(x,y){var a=pk.indexOf(x.id),b=pk.indexOf(y.id);return (a<0?99:a)-(b<0?99:b);});}var max=g.length>1?11:5;box.innerHTML='';list.slice(0,max).forEach(function(b){var im=document.createElement('img');im.src=b.thumb||b.cover;im.alt='';im.loading='lazy';box.appendChild(im);});if(list.length>max){var i=document.createElement('i');i.textContent='+'+(list.length-max);box.appendChild(i);}});}
+(function(){function fill(){if(typeof BOOKS==='undefined')return;document.querySelectorAll('.gdots[data-groups]').forEach(function(box){var g=box.dataset.groups.split(',');var list=BOOKS.filter(function(b){return g.indexOf(b.group)>-1&&(b.thumb||b.cover)});if(box.dataset.pick){var pk=box.dataset.pick.split(',');list.sort(function(x,y){var a=pk.indexOf(x.id),b=pk.indexOf(y.id);return (a<0?99:a)-(b<0?99:b);});}var max=box.dataset.max?+box.dataset.max:(g.length>1?11:5);box.innerHTML='';list.slice(0,max).forEach(function(b){var im=document.createElement('img');im.src=b.thumb||b.cover;im.alt='';im.loading='lazy';box.appendChild(im);});if(list.length>max){var i=document.createElement('i');i.textContent='+'+(list.length-max);box.appendChild(i);}});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fill);else fill();})();
 </script>
 <script>
@@ -3376,6 +3400,11 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 var sel='#glance .gpt>span,#glance .gnext a>span,#glance .grh p,#glance .gecot>span';
 document.querySelectorAll(sel).forEach(function(el){if(el.children.length)return;var t=el.textContent;var parts=t.replace('围绕孩子展开','围绕孩子展开\u0001').replace('圍繞孩子展開','圍繞孩子展開\u0001').match(/[^、， (\u0001]+[、，\u0001]?| ([^)]*)/g);if(parts)parts=parts.map(function(p){return p.replace('\u0001','')});if(!parts||parts.length<2)return;el.textContent='';parts.forEach(function(p){var sp=document.createElement('span');sp.className='nb';sp.textContent=p;el.appendChild(sp);});});})();
 </script>
+<button type="button" id="gback" aria-label="Back to the overview">↑ Back to the overview</button>
+<script>(function(){var g=document.getElementById('glance'),b=document.getElementById('gback');if(!g||!b)return;var y=null;
+g.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;y=window.scrollY;setTimeout(function(){b.classList.add('on')},350);});
+b.addEventListener('click',function(){if(y!==null)window.scrollTo({top:y,behavior:'smooth'});b.classList.remove('on');y=null;});
+window.addEventListener('scroll',function(){if(y===null)return;var r=g.getBoundingClientRect();if(r.bottom>innerHeight*.5&&r.top<innerHeight*.5){b.classList.remove('on');y=null;}},{passive:true});})();</script>
 </body>
 </html>
 
